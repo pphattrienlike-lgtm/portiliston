@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>프로젝트 기록 – 팜팟지엔</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ===== HTML 1. CSS 파일 연결 / CSS 文件连接 / Liên kết tệp CSS =====
+       [학생 작성] css 폴더 안의 style.css 를 이 페이지에 연결하는 영역입니다.
+       [学生编写] 把 css 文件夹中的 style.css 连接到这个页面。
+       [Sinh viên viết] Liên kết tệp style.css trong thư mục css vào trang này. -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="inner">
+        <a class="brand" href="#top" title="맨 위로">&lt;PhamPhatTrien /&gt;</a>
+        <nav class="menu" aria-label="메뉴">
+          <a href="#projects">프로젝트</a>
+          <a href="#contact">연락</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="sec hero" id="top">
+        <div class="inner">
+          <div>
+            <span class="tag">프로젝트 기록</span>
+            <h1>만든 것을<br />모아 둡니다.</h1>
+            <p>
+              안녕하세요, 신라대학교 컴퓨터공학과 짠반쿠에입니다. 웹을 배우며
+              만든 페이지를 이곳에 한 장씩 쌓아 갑니다.
+            </p>
+            <div class="btns">
+              <a class="btn" href="#projects">프로젝트 보기</a>
+              <a
+                class="btn alt"
+                href="https://github.com/pphattrienlike-lgtm"
+                target="_blank"
+                rel="noopener"
+                >GitHub 가기</a
+              >
+            </div>
+          </div>
+          <dl class="box">
+            <div>
+              <dt>학교</dt>
+              <dd>신라대학교</dd>
+            </div>
+            <div>
+              <dt>전공</dt>
+              <dd>컴퓨터공학과</dd>
+            </div>
+            <div>
+              <dt>관심 분야</dt>
+              <dd>웹 프론트엔드</dd>
+            </div>
+            <div>
+              <dt>이메일</dt>
+              <dd>S-202562023@sillain.ac.kr</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ===== HTML 2. 프로젝트 구역 / 项目区域 / Khu vực dự án =====
+         [학생 작성] 프로젝트를 보여 주는 구역(id="projects")을 만드는 영역입니다.
+         제목과 안내 문장, 분류 버튼이 들어갈 빈 상자(id="filters"),
+         카드가 들어갈 빈 상자(id="cards")를 둡니다. 버튼과 카드는 JS 가 채웁니다.
+
+         [学生编写] 创建用来展示项目的区域（id="projects"）。
+         放入标题和说明文字、用来放分类按钮的空盒子（id="filters"）、
+         用来放卡片的空盒子（id="cards"）。按钮和卡片由 JS 填充。
+
+         [Sinh viên viết] Tạo khu vực hiển thị dự án (id="projects").
+         Gồm tiêu đề, câu hướng dẫn, một hộp trống để chứa nút phân loại (id="filters")
+         và một hộp trống để chứa thẻ (id="cards"). Nút và thẻ sẽ do JS điền vào. -->
+      <section class="sec projects" id="projects">
+        <div class="inner">
+          <h2>프로젝트</h2>
+          <p class="intro">카트를 누르면 완성된 페이지가 서 탭으로 열립니다.</p>
+          <div
+            class="filters"
+            id="filters"
+            role="group"
+            aria-label="프로젝트 분류"
+          ></div>
+          <div class="cards" id="cards"></div>
+          <noscript><p>프로젝트를 보려면 JavaScript를 켜 주세요.</p></noscript>
+        </div>
+      </section>
+      <section class="sec contact" id="contact">
+        <div class="inner">
+          <div>
+            <h2>GitHub 에서 더 보기</h2>
+            <p>모든 저장소는 프로필 페이지에서 볼 수 있습니다.</p>
+          </div>
+          <a
+            class="btn"
+            href="https://github.com/pphattrienlike-lgtm"
+            target="_blank"
+            rel="noopener"
+            >github.com/pphattrienlike-lgtm</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="inner">
+        <span>© 2026 짠반쿠에 · 신라대학교 컴퓨터공학과</span>
+        <span>HTML, CSS, JavaScript 로 만들었습니다.</span>
+      </div>
+    </footer>
+
+    <!-- ===== HTML 3. JS 파일 연결 / JS 文件连接 / Liên kết tệp JS =====
+       [학생 작성] js 폴더 안의 script.js 를 이 페이지에 연결하는 영역입니다.
+       화면 요소가 모두 만들어진 뒤에 실행되도록 body 맨 아래에 둡니다.
+
+       [学生编写] 把 js 文件夹中的 script.js 连接到这个页面。
+       为了在页面元素全部生成之后再执行，放在 body 的最下面。
+
+       [Sinh viên viết] Liên kết tệp script.js trong thư mục js vào trang này.
+       Đặt ở cuối thẻ body để chương trình chạy sau khi tất cả phần tử trên trang đã được tạo. -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
